@@ -11,7 +11,7 @@
 - Descargar los ficheros a tu equipo local (Archivos individuales o carpetas completas).
 - Reproducir ficheros de audio y video directamente desde tu navegador (Solo ciertos tipos de ficheros, los soportados por la mayoría de navegadores).
 - Crear un enlace para poder reproducirlo desde una aplicación externa (Los ficheros se sirven a demanda).
-- Exportar carpetas y sus ficheros a `.strm` para poder usarlo como fuente de datos de por ejemplo Emby, Jellyfin, etc. (Depende del soporte que las aplicaciones den a este formato)
+- Exportar carpetas y sus ficheros a `.strm` para poder usarlo como fuente de datos de por ejemplo Emby, Jellyfin, kodi, etc. (Depende del soporte que las aplicaciones den a este formato)
 - Compartir ficheros o carpetas completas.
 - Crear una copia de seguridad del sistema de ficheros del canal
 - Recuperar la copia de seguridad.
@@ -22,7 +22,7 @@
 - Descargar los ficheros a tu equipo local (Archivos individuales o carpetas completas).
 - Reproducir ficheros de audio y video directamente desde tu navegador (Solo ciertos tipos de ficheros, los soportados por la mayoría de navegadores).
 - Crear un enlace para poder reproducirlo desde una aplicación externa (Los ficheros se sirven a demanda).
-- Exportar carpetas y sus ficheros a `.strm` para poder usarlo como fuente de datos de por ejemplo Emby, Jellyfin, etc. (Depende del soporte que las aplicaciones den a este formato)
+- Exportar carpetas y sus ficheros a `.strm` para poder usarlo como fuente de datos de por ejemplo Emby, Jellyfin, kodi, etc. (Depende del soporte que las aplicaciones den a este formato)
 - Crear una copia de seguridad del sistema de ficheros del canal
 - Recuperar la copia de seguridad.
 
