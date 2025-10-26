@@ -17,7 +17,7 @@
 - Recuperar la copia de seguridad.
 
 ### En los canales públicos no gestionados por TelegramFileManager podrás:
-- [Escanear](https://github.com/mateof/TelegramFileManager/wiki/Escaneo-de-canales-p%C3%BAblicos#escanear-canales-p%C3%BAblicos) todos los ficheros del canal.
+- [Escanear](Escaneo-de-canales-p%C3%BAblicos) todos los ficheros del canal.
 - Organizarlos en carpetas y subcarpetas.
 - Descargar los ficheros a tu equipo local (Archivos individuales o carpetas completas).
 - Reproducir ficheros de audio y video directamente desde tu navegador (Solo ciertos tipos de ficheros, los soportados por la mayoría de navegadores).
