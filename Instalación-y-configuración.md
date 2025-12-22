@@ -36,7 +36,7 @@ Al iniciar TelegramFileManager por primera vez, se mostrará el asistente de con
 ### Paso 1: Configurar MongoDB
 
 1. Introduce la cadena de conexión de MongoDB
-   - Ejemplo local: `mongodb://localhost:27017`
+   - Ejemplo local: `mongodb://usuario:password@localhost:27017`
    - Ejemplo Atlas: `mongodb+srv://usuario:password@cluster.mongodb.net`
 2. Pulsa "Probar conexión" para verificar
 3. Si la conexión es exitosa, continúa al siguiente paso
