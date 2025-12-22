@@ -49,14 +49,6 @@ Al iniciar TelegramFileManager por primera vez, se mostrará el asistente de con
 
 ### Paso 3: Iniciar sesión en Telegram
 
-Tienes dos opciones para autenticarte:
-
-#### Opción A: Código QR
-1. Abre la app de Telegram en tu móvil
-2. Ve a Ajustes > Dispositivos > Vincular dispositivo
-3. Escanea el código QR mostrado en pantalla
-
-#### Opción B: Número de teléfono
 1. Introduce tu número de teléfono con código de país
 2. Recibirás un código de verificación en Telegram
 3. Introduce el código
