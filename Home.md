@@ -1,6 +1,6 @@
 # TelegramFileManager
 
-<img width="2499" height="890" alt="TFM Home" src="https://github.com/user-attachments/assets/f03ce413-a5d4-4465-a2a4-44d06d2e509f" />
+<img alt="TFM Home" src="https://github.com/user-attachments/assets/f03ce413-a5d4-4465-a2a4-44d06d2e509f" />
 
 
 **TelegramFileManager** es una aplicación web que te permite usar Telegram como un sistema de almacenamiento en la nube ilimitado. Gestiona tus archivos en canales de Telegram con una interfaz intuitiva similar a un explorador de archivos.
@@ -14,7 +14,7 @@
 - Los archivos grandes se dividen automáticamente (split) para superar los límites de Telegram
 - Organiza tus archivos en carpetas y subcarpetas
 
-<img width="1210" height="870" alt="TFM Configuration" src="https://github.com/user-attachments/assets/732fd3dd-5156-435f-a1d0-121d0f890878" />
+<img alt="TFM Configuration" src="https://github.com/user-attachments/assets/732fd3dd-5156-435f-a1d0-121d0f890878" />
 
 
 ### Gestión de archivos
@@ -24,7 +24,7 @@
 - Vista en grid para visualización rápida
 - Soporte para favoritos en canales
 
-<img width="2190" height="890" alt="TFM File Manager" src="https://github.com/user-attachments/assets/22942629-76f3-429c-bb07-4913292b4f85" />
+<img alt="TFM File Manager" src="https://github.com/user-attachments/assets/22942629-76f3-429c-bb07-4913292b4f85" />
 
 
 ### Reproducción multimedia
@@ -36,7 +36,7 @@
 
 ### Transferencias
 
-<img width="2505" height="772" alt="TFM Uploads list" src="https://github.com/user-attachments/assets/95e77403-9e1a-4453-85c5-102b51f94507" />
+<img alt="TFM Uploads list" src="https://github.com/user-attachments/assets/95e77403-9e1a-4453-85c5-102b51f94507" />
 
 
 - [Descargas y subidas](Descargas-y-subidas) con seguimiento de progreso
@@ -102,7 +102,7 @@ En canales públicos de terceros podrás:
 <img width="502" height="475" alt="TFM Refresh data channel" src="https://github.com/user-attachments/assets/f434912e-d96d-446b-b36e-b097e71559f7" />
 
 
-<img width="2190" height="890" alt="TFM File Manager" src="https://github.com/user-attachments/assets/f89a1fcc-cc34-4cb8-9eb9-cb4ca6373133" />
+<img alt="TFM File Manager" src="https://github.com/user-attachments/assets/f89a1fcc-cc34-4cb8-9eb9-cb4ca6373133" />
 
 
 ---
